@@ -37,7 +37,7 @@ sudo apt install ros-$ROS_DISTRO-tf-transformations
 sudo pip3 install transforms3d
 
 ### 2.2 运行
-安装完成依赖后，可以使用 colcon 工具进行构建和运行。
+安装完成依赖后，可以使用 colcon 工具进行构建和 运行。
 
 构建功能包
 colcon build
